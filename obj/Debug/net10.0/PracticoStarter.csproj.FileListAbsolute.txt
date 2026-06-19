@@ -1,0 +1,14 @@
+C:\Users\Ivan\Desktop\PracticoStarter\bin\Debug\net10.0\PracticoStarter.exe
+C:\Users\Ivan\Desktop\PracticoStarter\bin\Debug\net10.0\PracticoStarter.deps.json
+C:\Users\Ivan\Desktop\PracticoStarter\bin\Debug\net10.0\PracticoStarter.runtimeconfig.json
+C:\Users\Ivan\Desktop\PracticoStarter\bin\Debug\net10.0\PracticoStarter.dll
+C:\Users\Ivan\Desktop\PracticoStarter\bin\Debug\net10.0\PracticoStarter.pdb
+C:\Users\Ivan\Desktop\PracticoStarter\obj\Debug\net10.0\PracticoStarter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ivan\Desktop\PracticoStarter\obj\Debug\net10.0\PracticoStarter.AssemblyInfoInputs.cache
+C:\Users\Ivan\Desktop\PracticoStarter\obj\Debug\net10.0\PracticoStarter.AssemblyInfo.cs
+C:\Users\Ivan\Desktop\PracticoStarter\obj\Debug\net10.0\PracticoStarter.csproj.CoreCompileInputs.cache
+C:\Users\Ivan\Desktop\PracticoStarter\obj\Debug\net10.0\PracticoStarter.dll
+C:\Users\Ivan\Desktop\PracticoStarter\obj\Debug\net10.0\refint\PracticoStarter.dll
+C:\Users\Ivan\Desktop\PracticoStarter\obj\Debug\net10.0\PracticoStarter.pdb
+C:\Users\Ivan\Desktop\PracticoStarter\obj\Debug\net10.0\PracticoStarter.genruntimeconfig.cache
+C:\Users\Ivan\Desktop\PracticoStarter\obj\Debug\net10.0\ref\PracticoStarter.dll
